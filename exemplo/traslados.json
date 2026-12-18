@@ -1,0 +1,65 @@
+{
+  "needs": {
+    "passengers": 2,
+    "bags": 3,
+    "budget": 60,
+    "minutesAvailable": 150,
+    "bufferMinutes": 30
+  },
+  "options": [
+    {
+      "mode": "Taxi",
+      "minutes": 45,
+      "cost": 38,
+      "maxPassengers": 4,
+      "maxBags": 4,
+      "reliability": 4,
+      "doorToDoor": true
+    },
+    {
+      "mode": "Rideshare",
+      "minutes": 50,
+      "cost": 32,
+      "maxPassengers": 4,
+      "maxBags": 3,
+      "reliability": 3,
+      "doorToDoor": true
+    },
+    {
+      "mode": "Express train",
+      "minutes": 35,
+      "cost": 18,
+      "maxPassengers": 99,
+      "maxBags": 6,
+      "reliability": 5,
+      "doorToDoor": false
+    },
+    {
+      "mode": "Airport bus",
+      "minutes": 75,
+      "cost": 9,
+      "maxPassengers": 40,
+      "maxBags": 4,
+      "reliability": 3,
+      "doorToDoor": false
+    },
+    {
+      "mode": "Shared shuttle",
+      "minutes": 70,
+      "cost": 24,
+      "maxPassengers": 8,
+      "maxBags": 8,
+      "reliability": 4,
+      "doorToDoor": true
+    },
+    {
+      "mode": "Rental car",
+      "minutes": 55,
+      "cost": 85,
+      "maxPassengers": 5,
+      "maxBags": 4,
+      "reliability": 4,
+      "doorToDoor": false
+    }
+  ]
+}
